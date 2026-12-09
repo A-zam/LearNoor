@@ -1,0 +1,10 @@
+learnoor
+learnoor.exe
+test
+test.exe
+tests/tmp/
+.gstack/
+
+web/engine/engine.exe
+web/engine/engine
+data-sample/
